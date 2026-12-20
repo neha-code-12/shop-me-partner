@@ -20,8 +20,8 @@ function App() {
       <Routes>
         <Route path="sign-in" element={<SignIn />} />
         <Route path="sign-up" element={<SignUp />} />
-        <Routes path="onboarding" element={<Onboarding />} />
-        <Route path="dashboard" element={<Dashboard />} />
+        <Route path="onboarding" element={<Onboarding />} />
+        <Route path="/" element={<Dashboard />} />
         <Route path="products" element={<Products />} />
         <Route path="team-management" element={<TeamManagement />} />
         <Route path="transaction" element={<Transaction />} />
