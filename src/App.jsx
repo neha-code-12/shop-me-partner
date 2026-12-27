@@ -9,6 +9,7 @@ import {
   Profile,
   SignIn,
   SignUp,
+  ContactUs,
   TeamManagement,
   Terms,
   Transaction,
@@ -30,6 +31,7 @@ function App() {
         <Route path="terms" element={<Terms />} />
         <Route path="privacy" element={<Privacy />} />
         <Route path="about" element={<About />} />
+        <Route path="contact-us" element={<ContactUs />} />
       </Routes>
     </BrowserRouter>
   );

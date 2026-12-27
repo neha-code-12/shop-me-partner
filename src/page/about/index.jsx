@@ -1,4 +1,6 @@
+import { AppLayout } from "../../layout";
+
 const About = () => {
-  return <>About</>;
+  return <AppLayout>about</AppLayout>;
 };
 export default About;
